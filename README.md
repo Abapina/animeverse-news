@@ -1,5 +1,7 @@
 # Animeverse News
 
+**Live:** https://animeverse-news.vercel.app
+
 A small web app that keeps you up to date with anime and manga news. It pulls headlines from public RSS feeds, merges them into one feed and checks for new stories every 5 minutes. It can also show a browser pop-up when something new lands.
 
 **Stack:** React + Vite + Tailwind CSS for the page, and a single Vercel serverless function (`api/news.js`) that reads the RSS feeds. There is no database and no API keys, and everything runs on free tiers with no payment card.
